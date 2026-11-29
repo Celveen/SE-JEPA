@@ -9,7 +9,7 @@
 
 **将部署经验转化为可复用的预测知识**
 
-[![Project Website](https://img.shields.io/badge/Project-Website-2563eb.svg)](https://12138tyy.github.io/SE-pages/)
+[![Project Website](https://img.shields.io/badge/Project-Website-2563eb.svg)](https://celveen.github.io/SE-JEPA-Page/)
 [![Arxiv](https://img.shields.io/badge/Paper-coming%20soon-b31b1b.svg)](#citation)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
