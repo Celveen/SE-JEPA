@@ -10,7 +10,7 @@
 **将部署经验转化为可复用的预测知识**
 
 [![Project Website](https://img.shields.io/badge/Project-Website-2563eb.svg)](https://celveen.github.io/SE-JEPA-Page/)
-[![Arxiv](https://img.shields.io/badge/Paper-coming%20soon-b31b1b.svg)](#citation)
+[![arXiv:2611.39434](https://img.shields.io/badge/arXiv-2611.39434-b31b1b.svg)](https://arxiv.org/abs/2611.39434)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 <img src="assets/summary.gif" width="100%" alt="SE-JEPA 方法概览动画">
@@ -106,10 +106,14 @@ python scripts/run_stream.py --stream shape_s100 --method sejepa --config sejepa
 如果本工作对您有所帮助，欢迎引用：
 
 ```bibtex
-@article{sejepa2026,
-  title   = {SE-JEPA: Self-Evolving Latent World Models},
-  author  = {Anonymous},
-  year    = {2026}
+@misc{sejepa2026,
+  title         = {SE-JEPA: Self-Evolving Latent World Models},
+  author        = {Chen Lin and Tu Yiyang and Jiacheng Zhou and Haotian Pu and Bin Li and Longtai Zhang and Shuangkang Fang and Hongwei Wang},
+  year          = {2026},
+  eprint        = {2611.39434},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.AI},
+  url           = {https://arxiv.org/abs/2611.39434}
 }
 ```
 
